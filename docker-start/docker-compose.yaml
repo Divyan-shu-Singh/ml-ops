@@ -1,0 +1,12 @@
+version: '3.0'
+services:
+  web:
+    image: web-app
+    build: .
+    ports:
+      - "5000:8000"
+  redis:
+    image: redis
+
+  # mysql:
+  #   image: mysql 
